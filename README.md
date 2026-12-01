@@ -26,6 +26,3 @@ Use Jupyter with Python 3, pandas, and matplotlib. Keep `school_locations.csv` w
 
 Allegheny Center and Squirrel Hill South tie for the most listed school programs with six each. Squirrel Hill South has the most listed playground equipment with 32 records. These are separate measures, not the final group result.
 
-## Still to finish
-
-Create the combined notebook explaining how the three measures are combined, identify the overall winner, and include a personal conclusion from each member.
